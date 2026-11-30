@@ -14,8 +14,8 @@ Vengo del front-end, así que me interesa el puente entre diseño y código: **t
 |---|---|---|
 | [**design-system**](https://github.com/agustin-f/design-system) | Design system en Angular: tokens compartidos con Figma, componentes reutilizables y documentación interactiva con playground. | [Ver demo](https://jovial-torrone-546f61.netlify.app) |
 | [**tokens-zeroheight**](https://github.com/agustin-f/tokens-zeroheight) | Flujo Figma → Zeroheight → GitHub → Netlify: los tokens se publican desde Zeroheight como Pull Request y se despliegan solos, con tema claro y oscuro. | [Ver demo](https://tokens-zeroheight.netlify.app) |
-| [**design-system-texts**](https://github.com/agustin-f/design-system-texts) | Prueba de automatización y versionado de textos de contenido desde Zeroheight. | — |
-| [**flux-design-system**](https://github.com/agustin-f/flux-design-system) | Exploración de un design system propio (Flux) llevado a código. | — |
+
+**Otras exploraciones:** [design-system-texts](https://github.com/agustin-f/design-system-texts) (versionado de textos desde Zeroheight) · [flux-design-system](https://github.com/agustin-f/flux-design-system) (design system propio en código)
 
 ---
 
