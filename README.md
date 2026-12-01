@@ -10,12 +10,12 @@ Vengo del front-end, así que me interesa el puente entre diseño y código: **t
 
 ### 🧪 Proyectos destacados
 
-| Proyecto | Qué es | Demo |
-|---|---|---|
-| [**flux-design-system**](https://github.com/agustin-f/flux-design-system) | Mi design system propio: tokens en Figma que se convierten en variables CSS, modo claro y oscuro, componentes en React y una pantalla de ejemplo armada solo con el sistema. Es el caso principal de mi [Behance](https://www.behance.net/afarisano). | [Ver demo](https://flux-design-system.vercel.app) |
-| [**gancho**](https://github.com/agustin-f/gancho) | Producto propio de punta a punta: research con mis datos de Workana (573 propuestas), diseño en Figma y MVP con Next.js, Supabase y Stripe. Genera propuestas freelance con un método de 4 partes. | [Ver demo](https://gancho-delta.vercel.app) |
-| [**design-system**](https://github.com/agustin-f/design-system) | Design system en Angular: tokens compartidos con Figma, componentes reutilizables y documentación interactiva con playground. | [Ver demo](https://jovial-torrone-546f61.netlify.app) |
-| [**tokens-zeroheight**](https://github.com/agustin-f/tokens-zeroheight) | Flujo Figma → Zeroheight → GitHub → Netlify: los tokens se publican desde Zeroheight como Pull Request y se despliegan solos, con tema claro y oscuro. | [Ver demo](https://tokens-zeroheight.netlify.app) |
+| Proyecto | Qué es | Demo | Caso |
+|---|---|---|---|
+| [**flux-design-system**](https://github.com/agustin-f/flux-design-system) | Mi design system propio: tokens en Figma que se convierten en variables CSS, modo claro y oscuro, componentes en React y una pantalla de ejemplo armada solo con el sistema. | [Ver demo](https://flux-design-system.vercel.app) | [Behance](https://www.behance.net/gallery/237378441/Flux-Design-System-basado-en-tokens) |
+| [**gancho**](https://github.com/agustin-f/gancho) | Producto propio de punta a punta: research con mis datos de Workana (573 propuestas), diseño en Figma y MVP con Next.js, Supabase y Stripe. Genera propuestas freelance con un método de 4 partes. | [Ver demo](https://gancho-delta.vercel.app) | [Behance](https://www.behance.net/gallery/259310107/Gancho-Product-Design-de-datos-reales-a-MVP) |
+| [**design-system**](https://github.com/agustin-f/design-system) | Design system en Angular: tokens compartidos con Figma, componentes reutilizables y documentación interactiva con playground. | [Ver demo](https://jovial-torrone-546f61.netlify.app) | — |
+| [**tokens-zeroheight**](https://github.com/agustin-f/tokens-zeroheight) | Flujo Figma → Zeroheight → GitHub → Netlify: los tokens se publican desde Zeroheight como Pull Request y se despliegan solos, con tema claro y oscuro. | [Ver demo](https://tokens-zeroheight.netlify.app) | — |
 
 **Otras exploraciones:** [design-system-texts](https://github.com/agustin-f/design-system-texts) (versionado de textos desde Zeroheight)
 
