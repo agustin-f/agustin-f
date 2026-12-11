@@ -1,36 +1,36 @@
-# Hola, soy Agustín 👋
+# Hi, I'm Agustín 👋
 
-**Product Designer · Design Systems** — Tandil, Argentina · Remoto
+**Product Designer · Design Systems** — Tandil, Argentina · Remote
 
-Diseño productos digitales y los sistemas que los hacen escalar. Trabajé más de 5 años en el equipo de Experiencia de Usuario de **La Segunda Seguros**, donde co-creé y mantuve el design system de la compañía (tokens, variables, alias y modos en Figma, documentación en Zeroheight), base de productos que hoy están en producción.
+I design digital products and the systems that help them scale. I spent more than 5 years on the User Experience team at **La Segunda Seguros**, where I co-created and maintained the company's design system (tokens, variables, aliases, and modes in Figma, documentation in Zeroheight), the foundation for products that are now in production.
 
-Vengo del front-end, así que me interesa el puente entre diseño y código: **tokens que viajan de Figma al producto sin pasos manuales**. Este GitHub es mi laboratorio para eso.
+I have a front-end background, so I'm interested in the bridge between design and code: **tokens that travel from Figma to the product with no manual steps**. This GitHub is my lab for that.
 
 ---
 
-### 🧪 Proyectos destacados
+### 🧪 Featured projects
 
-| Proyecto | Qué es | Demo | Caso |
+| Project | What it is | Demo | Case study |
 |---|---|---|---|
-| [**flux-design-system**](https://github.com/agustin-f/flux-design-system) | Mi design system propio: tokens en Figma que se convierten en variables CSS, modo claro y oscuro, componentes en React y una pantalla de ejemplo armada solo con el sistema. | [Ver demo](https://flux-design-system.vercel.app) | [Behance](https://www.behance.net/gallery/237378441/Flux-Design-System-basado-en-tokens) |
-| [**gancho**](https://github.com/agustin-f/gancho) | Producto propio de punta a punta: research con mis datos de Workana (573 propuestas), diseño en Figma y MVP con Next.js, Supabase y Stripe. Genera propuestas freelance con un método de 4 partes. | [Ver demo](https://gancho-delta.vercel.app) | [Behance](https://www.behance.net/gallery/259310107/Gancho-Product-Design-de-datos-reales-a-MVP) |
-| [**design-system**](https://github.com/agustin-f/design-system) | Design system en Angular: tokens compartidos con Figma, componentes reutilizables y documentación interactiva con playground. | [Ver demo](https://jovial-torrone-546f61.netlify.app) | — |
-| [**tokens-zeroheight**](https://github.com/agustin-f/tokens-zeroheight) | Flujo Figma → Zeroheight → GitHub → Netlify: los tokens se publican desde Zeroheight como Pull Request y se despliegan solos, con tema claro y oscuro. | [Ver demo](https://tokens-zeroheight.netlify.app) | — |
+| [**flux-design-system**](https://github.com/agustin-f/flux-design-system) | My own design system: Figma tokens converted into CSS variables, light and dark modes, React components, and a sample screen built using only the system. | [View demo](https://flux-design-system.vercel.app) | [Behance](https://www.behance.net/gallery/237378441/Flux-Design-System-basado-en-tokens) |
+| [**gancho**](https://github.com/agustin-f/gancho) | An end-to-end product of my own: research with my Workana data (573 proposals), design in Figma, and an MVP built with Next.js, Supabase, and Stripe. It generates freelance proposals using a 4-part method. | [View demo](https://gancho-delta.vercel.app) | [Behance](https://www.behance.net/gallery/259310107/Gancho-Product-Design-de-datos-reales-a-MVP) |
+| [**design-system**](https://github.com/agustin-f/design-system) | An Angular design system: tokens shared with Figma, reusable components, and interactive documentation with a playground. | [View demo](https://jovial-torrone-546f61.netlify.app) | — |
+| [**tokens-zeroheight**](https://github.com/agustin-f/tokens-zeroheight) | A Figma → Zeroheight → GitHub → Netlify workflow: tokens are published from Zeroheight as a Pull Request and deployed automatically, with light and dark themes. | [View demo](https://tokens-zeroheight.netlify.app) | — |
 
-**Otras exploraciones:** [design-system-texts](https://github.com/agustin-f/design-system-texts) (versionado de textos desde Zeroheight)
-
----
-
-### 🛠️ Con qué trabajo
-
-**Diseño:** Figma (variables, modos, librerías, auto layout) · Zeroheight · Design Tokens · Prototipado · Accesibilidad
-**Código:** Angular · TypeScript · HTML · CSS / SCSS · Tailwind · Git
-**Proceso:** Células ágiles · Documentación de sistemas · Handoff y trabajo diario con desarrollo
+**Other explorations:** [design-system-texts](https://github.com/agustin-f/design-system-texts) (versioning UI copy from Zeroheight)
 
 ---
 
-### 📫 Dónde encontrarme
+### 🛠️ What I work with
 
-[Portfolio en Behance](https://www.behance.net/afarisano) · [LinkedIn](https://www.linkedin.com/in/afarisano/)
+**Design:** Figma (variables, modes, libraries, auto layout) · Zeroheight · Design Tokens · Prototyping · Accessibility
+**Code:** Angular · TypeScript · HTML · CSS / SCSS · Tailwind · Git
+**Process:** Agile squads · Design system documentation · Handoff and daily collaboration with development
 
-> 🔎 Abierto a oportunidades remotas como **Product Designer** o **Design Systems Designer**.
+---
+
+### 📫 Where to find me
+
+[Portfolio on Behance](https://www.behance.net/afarisano) · [LinkedIn](https://www.linkedin.com/in/afarisano/)
+
+> 🔎 Open to remote opportunities as a **Product Designer** or **Design Systems Designer**.
